@@ -1,1 +1,1 @@
-# -leanquote-mvp
+# leanquote-mvp
